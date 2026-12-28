@@ -1,0 +1,20 @@
+1	TUN	Tunis-Carthage	Tunis	Tunisie	60	International	Ouvert
+2	MIR	Monastir Habib-Bourguiba	Monastir	Tunisie	40	International	Ouvert
+3	DJE	Djerba-Zarzis	Djerba	Tunisie	40	International	Ouvert
+4	SFA	Sfax-Thyna	Sfax	Tunisie	15	International	Ouvert
+5	TOE	Tozeur-Nefta	Tozeur	Tunisie	10	International	Ouvert
+6	NBE	Enfidha-Hammamet	Enfidha	Tunisie	30	International	Ouvert
+7	TBJ	Tabarka-Aïn Draham	Tabarka	Tunisie	8	International	Fermé
+8	GAE	Gabès-Matmata	Gabès	Tunisie	6	National	En travaux
+9	CDG	Paris-Charles-de-Gaulle	Paris	France	90	International	Ouvert
+10	ORY	Paris-Orly	Paris	France	60	International	Ouvert
+11	LYS	Lyon-Saint-Exupéry	Lyon	France	40	International	Ouvert
+12	MRS	Marseille-Provence	Marseille	France	40	International	Ouvert
+13	FCO	Rome-Fiumicino	Rome	Italie	60	International	Ouvert
+14	MXP	Milan-Malpensa	Milan	Italie	50	International	Ouvert
+15	MAD	Madrid-Barajas	Madrid	Espagne	70	International	Ouvert
+16	LHR	Londres-Heathrow	Londres	Royaume-Uni	80	International	Ouvert
+17	FRA	Francfort-sur-le-Main	Francfort	Allemagne	80	International	Ouvert
+18	IST	Istanbul	Istanbul	Turquie	90	International	Ouvert
+19	DXB	Dubaï International	Dubai	Émirats	90	International	Ouvert
+20	JFK	New York-John-F.-Kennedy	New York	États-Unis	90	International	Ouvert
